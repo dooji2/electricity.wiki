@@ -1,0 +1,1 @@
+For now, the power API is still minimal. If you want to integrate with the electricity system, start by implementing `IElectricPowerConsumer` (see `ElectricityCapabilities`). Detailed documentation will be added later, but this interface shows the expected usage and lifecycle.
