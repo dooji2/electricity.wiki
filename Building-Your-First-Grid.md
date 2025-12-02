@@ -1,4 +1,4 @@
-In Electricity, a power grid usually goes like: Wind Turbine -> Electric Cabin -> Utility Pole -> Power Box. For now each Wind Turbine has its own simulation, in the future there will be **weather zones** which will be global.
+In Electricity, a power grid usually goes like: Wind Turbine -> Electric Cabin -> Utility Pole -> Power Box. There is a global weather simulation that affects wind turbines, which is how you get power.
 
 > [!TIP]
 > The more wires you have between Utility Poles, the better the power is preserved.
