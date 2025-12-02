@@ -1,6 +1,6 @@
 ## Electricity Mod Wiki
 
-Electricity is a Forge mod that adds a fully simulated electrical distribution system to Minecraft, with the aim of it being as close to real-life as possible.
+Electricity is a Forge mod that adds a fully simulated electrical distribution system to Minecraft, with the aim of it being as close to real-life as possible (and no, I'm not there yet).
 
 | Topic | Summary |
 | --- | --- |
@@ -9,10 +9,6 @@ Electricity is a Forge mod that adds a fully simulated electrical distribution s
 | [[Power Wrench & Utility Pole Config]] | Power Wrench usage and an overview of the Utility Pole's Configuration. |
 | [[Experimental Features]] | Use these at your own risk! |
 | [[Developer API Guide]] | A guide on adding support for Electricity's electricity to your blocks. |
-
-> [!WARNING]
-> **Known Issues**
-> - Major OBJ performance issues
 
 **Downloads**
 
