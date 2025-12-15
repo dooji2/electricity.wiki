@@ -5,6 +5,7 @@ Electricity is a Forge mod that adds a fully simulated electrical distribution s
 | Topic | Summary |
 | --- | --- |
 | [[Getting Started]] | What items are in the mod and their usage. |
+| [[Recipes]] | See available recipes for items. |
 | [[Building Your First Grid]] | A step-by-step tutorial on creating a power network with Electricity! |
 | [[Power Wrench & Utility Pole Config]] | Power Wrench usage and an overview of the Utility Pole's Configuration. |
 | [[Experimental Features]] | Use these at your own risk! |
